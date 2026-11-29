@@ -9,7 +9,19 @@
     "geom:bbox":"166.94871,-0.54539,166.94871,-0.54539",
     "geom:latitude":-0.54539,
     "geom:longitude":166.94871,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Menen",
+    "gn:country_code":"NR",
+    "gn:dem":8,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695310,
+    "gn:latitude":-0.54539,
+    "gn:longitude":166.94871,
+    "gn:modification_date":"2017-09-16",
+    "gn:name":"Menen",
     "gn:population":1400,
+    "gn:timezone":"Pacific/Nauru",
     "iso:country":"NR",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85675669 (Meneng), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695310: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695310"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895092442,
-    "wof:lastmodified":1795746204,
+    "wof:lastmodified":1795933023,
     "wof:name":"Menen",
     "wof:parent_id":85675669,
     "wof:placetype":"locality",

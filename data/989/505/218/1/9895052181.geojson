@@ -9,7 +9,19 @@
     "geom:bbox":"166.91259,-0.52574,166.91259,-0.52574",
     "geom:latitude":-0.52574,
     "geom:longitude":166.91259,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Denigomodu",
+    "gn:country_code":"NR",
+    "gn:dem":7,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12129637,
+    "gn:latitude":-0.52574,
+    "gn:longitude":166.91259,
+    "gn:modification_date":"2020-03-09",
+    "gn:name":"Denigomodu",
     "gn:population":1804,
+    "gn:timezone":"Pacific/Nauru",
     "iso:country":"NR",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85675629 (Aiwo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12129637: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12129637"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895052181,
-    "wof:lastmodified":1795735262,
+    "wof:lastmodified":1795933023,
     "wof:name":"Denigomodu",
     "wof:parent_id":85675629,
     "wof:placetype":"locality",
